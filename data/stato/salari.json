@@ -1,5 +1,5 @@
 {
-  "controllato_il": "2026-11-27",
+  "controllato_il": "2026-11-30",
   "ultimo_errore": null,
   "periodi": {
     "retribuzioni contrattuali (ISTAT)": "2026-10",
@@ -7,10 +7,18 @@
     "retribuzioni di fatto per ULA (ISTAT, OROS)": "2026-T2",
     "paga oraria per settore (ISTAT, RACLI)": "2023",
     "paga oraria per provincia (ISTAT, RACLI)": "2023",
-    "prezzi al consumo NIC (ISTAT)": "2026-10",
+    "prezzi al consumo NIC (ISTAT)": "2026-11",
     "prezzi al consumo IPCA (Eurostat)": "2026-10",
     "salari medi annui (OCSE)": "2025",
     "salario medio a tempo pieno (Eurostat)": "2025"
   },
-  "ritardi": []
+  "ritardi": [
+    {
+      "serie": "retribuzioni di fatto per ULA (ISTAT, OROS)",
+      "ultimo_periodo": "2026-T2",
+      "giorni_dalla_fine": 153,
+      "soglia_giorni": 150,
+      "dal": "2026-11-30"
+    }
+  ]
 }
