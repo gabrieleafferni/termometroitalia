@@ -1,6 +1,6 @@
 {
   "aggiornato_al": "2026-11-26",
-  "generato_il": "2026-11-30T20:21:12+00:00",
+  "generato_il": "2026-12-01T13:07:20+00:00",
   "fonte": "MIMIT via mirror benzina-data",
   "inizio_serie": "2026-07-28",
   "novita": [
@@ -147,7 +147,7 @@
       "tema": "carburanti",
       "carburante": "benzina",
       "titolo": "Il più alto da novembre 2026",
-      "testo": "Benzina: 1,942 €/l nella settimana del 23 novembre, il livello più alto da novembre 2026 (1,970 €/l).",
+      "testo": "Benzina: 1,928 €/l nella settimana del 30 novembre, il livello più alto da novembre 2026 (1,942 €/l).",
       "rilevanza": 70.1
     },
     {
@@ -155,7 +155,7 @@
       "tema": "carburanti",
       "carburante": "gasolio",
       "titolo": "Il più alto da novembre 2026",
-      "testo": "Gasolio: 2,195 €/l nella settimana del 23 novembre, il livello più alto da novembre 2026 (2,210 €/l).",
+      "testo": "Gasolio: 2,190 €/l nella settimana del 30 novembre, il livello più alto da novembre 2026 (2,195 €/l).",
       "rilevanza": 70.1
     },
     {
@@ -232,7 +232,7 @@
       "tema": "carburanti",
       "carburante": "benzina",
       "titolo": "Al netto dell'inflazione",
-      "testo": "Benzina: 1,942 €/l nella settimana del 23 novembre. Al netto dell'inflazione resta sotto il picco di marzo 2022, che ai prezzi di novembre 2026 vale 2,555 €/l; in termini reali è il livello più alto da novembre 2026.",
+      "testo": "Benzina: 1,928 €/l nella settimana del 30 novembre. Al netto dell'inflazione resta sotto il picco di marzo 2022, che ai prezzi di novembre 2026 vale 2,555 €/l; in termini reali è il livello più alto da novembre 2026.",
       "rilevanza": 62
     },
     {
@@ -240,7 +240,7 @@
       "tema": "carburanti",
       "carburante": "gasolio",
       "titolo": "Al netto dell'inflazione",
-      "testo": "Gasolio: 2,195 €/l nella settimana del 23 novembre. Al netto dell'inflazione resta sotto il picco di marzo 2022, che ai prezzi di novembre 2026 vale 2,520 €/l; in termini reali è il livello più alto da novembre 2026.",
+      "testo": "Gasolio: 2,190 €/l nella settimana del 30 novembre. Al netto dell'inflazione resta sotto il picco di marzo 2022, che ai prezzi di novembre 2026 vale 2,520 €/l; in termini reali è il livello più alto da novembre 2026.",
       "rilevanza": 62
     },
     {
@@ -257,7 +257,7 @@
       "tema": "carburanti",
       "carburante": "benzina",
       "titolo": "Quanto pesano le tasse",
-      "testo": "Dei 1,942 €/l della benzina, 1,023 sono accise e IVA (53%). Dato MASE, settimana del 23 novembre.",
+      "testo": "Dei 1,928 €/l della benzina, 1,020 sono accise e IVA (53%). Dato MASE, settimana del 30 novembre.",
       "rilevanza": 58
     },
     {
