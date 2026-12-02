@@ -1,7 +1,7 @@
 {
-  "data_estrazione": "2026-11-26",
-  "fonte": "MIMIT via mirror benzina-data",
-  "righe_prezzi": 92900,
-  "impianti_attivi": 23977,
-  "scaricato_il": "2026-12-02T09:59:41+00:00"
+  "data_estrazione": "2026-12-01",
+  "fonte": "MIMIT",
+  "righe_prezzi": 92894,
+  "impianti_attivi": 23990,
+  "scaricato_il": "2026-12-02T21:41:37+00:00"
 }
