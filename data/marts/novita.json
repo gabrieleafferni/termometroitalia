@@ -1,6 +1,6 @@
 {
-  "aggiornato_al": "2026-12-06",
-  "generato_il": "2026-12-07T15:37:30+00:00",
+  "aggiornato_al": "2026-12-07",
+  "generato_il": "2026-12-08T07:53:49+00:00",
   "fonte": "MIMIT",
   "inizio_serie": "2026-07-28",
   "novita": [
@@ -9,11 +9,11 @@
       "tema": "carburanti",
       "carburante": "benzina",
       "titolo": "Benzina self",
-      "valore": 1.897,
+      "valore": 1.896,
       "unita": "€/l",
-      "delta_7g": -0.0332,
-      "delta_30g": -0.1324,
-      "testo": "Benzina self a 1,897 €/l: −3,3 cent in una settimana, −13,2 cent in un mese.",
+      "delta_7g": -0.0346,
+      "delta_30g": -0.1338,
+      "testo": "Benzina self a 1,896 €/l: −3,5 cent in una settimana, −13,4 cent in un mese.",
       "rilevanza": 90
     },
     {
@@ -23,9 +23,9 @@
       "titolo": "Metano",
       "valore": 2.169,
       "unita": "€/kg",
-      "delta_7g": 0.0135,
-      "delta_30g": 0.216,
-      "testo": "Metano a 2,169 €/kg: +1,4 cent in una settimana, +21,6 cent in un mese.",
+      "delta_7g": 0.0133,
+      "delta_30g": 0.2158,
+      "testo": "Metano a 2,169 €/kg: +1,3 cent in una settimana, +21,6 cent in un mese.",
       "rilevanza": 90
     },
     {
@@ -44,12 +44,12 @@
       "tema": "carburanti",
       "carburante": "gasolio",
       "titolo": "Gasolio self",
-      "valore": 2.174,
+      "valore": 2.173,
       "unita": "€/l",
-      "delta_7g": -0.019,
-      "delta_30g": -0.0845,
-      "testo": "Gasolio self a 2,174 €/l: −1,9 cent in una settimana, −8,5 cent in un mese.",
-      "rilevanza": 83.8
+      "delta_7g": -0.0202,
+      "delta_30g": -0.0857,
+      "testo": "Gasolio self a 2,173 €/l: −2,0 cent in una settimana, −8,6 cent in un mese.",
+      "rilevanza": 84.3
     },
     {
       "id": "barile_gasolio",
@@ -58,6 +58,14 @@
       "titolo": "Dal barile alla pompa",
       "testo": "Gasolio: nella settimana del 30 novembre il prezzo industriale (1,122 €/l, senza tasse) supera di 57 centesimi il costo del greggio Brent (0,548 €/l, 95 $ al barile). È 1,8 volte la media 2005–2025 (33 centesimi in euro di oggi).",
       "rilevanza": 78.8
+    },
+    {
+      "id": "benzina_striscia",
+      "tema": "carburanti",
+      "carburante": "benzina",
+      "titolo": "9 giorni di ribasso",
+      "testo": "Benzina self: 9 rilevazioni consecutive in ribasso.",
+      "rilevanza": 78
     },
     {
       "id": "salari_inflazione",
@@ -81,11 +89,11 @@
       "rilevanza": 76.1
     },
     {
-      "id": "benzina_striscia",
+      "id": "gasolio_striscia",
       "tema": "carburanti",
-      "carburante": "benzina",
+      "carburante": "gasolio",
       "titolo": "8 giorni di ribasso",
-      "testo": "Benzina self: 8 rilevazioni consecutive in ribasso.",
+      "testo": "Gasolio self: 8 rilevazioni consecutive in ribasso.",
       "rilevanza": 76
     },
     {
@@ -96,14 +104,6 @@
       "titolo": "Salari reali ancora sotto il 2021",
       "testo": "Al netto dell'inflazione, negli ultimi 12 mesi i salari contrattuali valgono il 6,0% in meno che nel 2021 (6,9% con l'IPCA). Il punto più basso: −9,7% nei 12 mesi fino a settembre 2023.",
       "rilevanza": 76
-    },
-    {
-      "id": "gasolio_striscia",
-      "tema": "carburanti",
-      "carburante": "gasolio",
-      "titolo": "7 giorni di ribasso",
-      "testo": "Gasolio self: 7 rilevazioni consecutive in ribasso.",
-      "rilevanza": 74
     },
     {
       "id": "salari_settori",
@@ -135,8 +135,8 @@
       "tema": "carburanti",
       "carburante": "benzina",
       "titolo": "Il costo di un pieno",
-      "testo": "Un pieno da 50 litri di benzina self costa 94,86 €: 6,62 € in meno di un mese fa.",
-      "valore": 94.86,
+      "testo": "Un pieno da 50 litri di benzina self costa 94,78 €: 6,69 € in meno di un mese fa.",
+      "valore": 94.78,
       "unita": "€",
       "rilevanza": 70
     },
@@ -221,7 +221,7 @@
       "tema": "carburanti",
       "carburante": "benzina",
       "titolo": "Divario tra regioni",
-      "testo": "Benzina self: Basilicata è la regione più cara (1,919 €/l), Veneto la più economica (1,886). Differenza: 3,3 cent.",
+      "testo": "Benzina self: Basilicata è la regione più cara (1,918 €/l), Veneto la più economica (1,885). Differenza: 3,3 cent.",
       "rilevanza": 55
     },
     {
@@ -229,8 +229,8 @@
       "tema": "carburanti",
       "carburante": "benzina",
       "titolo": "Il pieno in autostrada",
-      "testo": "Un pieno di benzina da 50 litri costa in media 1,71 € in più in autostrada.",
-      "valore": 1.71,
+      "testo": "Un pieno di benzina da 50 litri costa in media 1,73 € in più in autostrada.",
+      "valore": 1.73,
       "unita": "€",
       "rilevanza": 50
     }
