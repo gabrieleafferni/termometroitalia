@@ -1,5 +1,5 @@
 {
-  "controllato_il": "2026-12-08",
+  "controllato_il": "2026-12-09",
   "ultimo_errore": null,
   "periodi": {
     "retribuzioni contrattuali (ISTAT)": "2026-10",
@@ -16,7 +16,7 @@
     {
       "serie": "retribuzioni di fatto per ULA (ISTAT, OROS)",
       "ultimo_periodo": "2026-T2",
-      "giorni_dalla_fine": 161,
+      "giorni_dalla_fine": 162,
       "soglia_giorni": 150,
       "dal": "2026-11-30"
     }
