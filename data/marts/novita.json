@@ -1,6 +1,6 @@
 {
   "aggiornato_al": "2026-12-08",
-  "generato_il": "2026-12-09T07:57:12+00:00",
+  "generato_il": "2026-12-09T21:16:15+00:00",
   "fonte": "MIMIT",
   "inizio_serie": "2026-07-28",
   "novita": [
@@ -60,14 +60,6 @@
       "rilevanza": 80
     },
     {
-      "id": "barile_gasolio",
-      "tema": "carburanti",
-      "carburante": "gasolio",
-      "titolo": "Dal barile alla pompa",
-      "testo": "Gasolio: nella settimana del 30 novembre il prezzo industriale (1,122 €/l, senza tasse) supera di 57 centesimi il costo del greggio Brent (0,548 €/l, 95 $ al barile). È 1,8 volte la media 2005–2025 (33 centesimi in euro di oggi).",
-      "rilevanza": 78.8
-    },
-    {
       "id": "gasolio_striscia",
       "tema": "carburanti",
       "carburante": "gasolio",
@@ -104,6 +96,14 @@
       "delta_30g": 0.065,
       "testo": "GPL a 0,848 €/l: −0,2 cent in una settimana, +6,5 cent in un mese.",
       "rilevanza": 76.0
+    },
+    {
+      "id": "barile_gasolio",
+      "tema": "carburanti",
+      "carburante": "gasolio",
+      "titolo": "Dal barile alla pompa",
+      "testo": "Gasolio: nella settimana del 7 dicembre il prezzo industriale (1,107 €/l, senza tasse) supera di 53 centesimi il costo del greggio Brent (0,574 €/l, 99 $ al barile). È 1,6 volte la media 2005–2025 (33 centesimi in euro di oggi).",
+      "rilevanza": 75.7
     },
     {
       "id": "salari_settori",
@@ -159,14 +159,6 @@
       "rilevanza": 68
     },
     {
-      "id": "barile_benzina",
-      "tema": "carburanti",
-      "carburante": "benzina",
-      "titolo": "Dal barile alla pompa",
-      "testo": "Benzina: nella settimana del 30 novembre il prezzo industriale (0,907 €/l, senza tasse) supera di 36 centesimi il costo del greggio Brent (0,548 €/l, 95 $ al barile). È 1,3 volte la media 2005–2025 (28 centesimi in euro di oggi).",
-      "rilevanza": 66.5
-    },
-    {
       "id": "gap_gasolio_benzina",
       "tema": "carburanti",
       "carburante": "gasolio",
@@ -207,6 +199,14 @@
       "titolo": "Anche le buste paga effettive sotto il 2021",
       "testo": "Contando straordinari, premi e arretrati (industria e servizi esclusa la PA), nel secondo trimestre 2026 la retribuzione per unità di lavoro vale, al netto dell'inflazione, il 6,6% in meno della media 2021.",
       "rilevanza": 62
+    },
+    {
+      "id": "barile_benzina",
+      "tema": "carburanti",
+      "carburante": "benzina",
+      "titolo": "Dal barile alla pompa",
+      "testo": "Benzina: nella settimana del 7 dicembre il prezzo industriale (0,881 €/l, senza tasse) supera di 31 centesimi il costo del greggio Brent (0,574 €/l, 99 $ al barile). È in linea con la media 2005–2025 (28 centesimi in euro di oggi).",
+      "rilevanza": 61.9
     },
     {
       "id": "tasse_benzina",
