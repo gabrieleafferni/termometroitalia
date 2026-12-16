@@ -1,6 +1,11 @@
 {
   "controllato_il": "2026-12-15",
-  "ultimo_errore": null,
+  "ultimo_errore": {
+    "il": "2026-12-16",
+    "fonti": [
+      "ISTAT (retribuzioni)"
+    ]
+  },
   "periodi": {
     "retribuzioni contrattuali (ISTAT)": "2026-10",
     "contratti in attesa di rinnovo (ISTAT)": "2026-10",
