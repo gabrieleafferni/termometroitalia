@@ -1,6 +1,6 @@
 {
-  "aggiornato_al": "2026-12-18",
-  "generato_il": "2026-12-19T07:52:10+00:00",
+  "aggiornato_al": "2026-12-19",
+  "generato_il": "2026-12-20T07:53:57+00:00",
   "fonte": "MIMIT",
   "inizio_serie": "2026-07-28",
   "novita": [
@@ -8,20 +8,20 @@
       "id": "gasolio_striscia",
       "tema": "carburanti",
       "carburante": "gasolio",
-      "titolo": "19 giorni di ribasso",
-      "testo": "Gasolio self: 19 rilevazioni consecutive in ribasso.",
-      "rilevanza": 98
+      "titolo": "20 giorni di ribasso",
+      "testo": "Gasolio self: 20 rilevazioni consecutive in ribasso.",
+      "rilevanza": 100
     },
     {
       "id": "benzina_quadro",
       "tema": "carburanti",
       "carburante": "benzina",
       "titolo": "Benzina self",
-      "valore": 1.872,
+      "valore": 1.87,
       "unita": "€/l",
-      "delta_7g": -0.0149,
-      "delta_30g": -0.1578,
-      "testo": "Benzina self a 1,872 €/l: −1,5 cent in una settimana, −15,8 cent in un mese.",
+      "delta_7g": -0.0139,
+      "delta_30g": -0.1596,
+      "testo": "Benzina self a 1,870 €/l: −1,4 cent in una settimana, −16,0 cent in un mese.",
       "rilevanza": 90
     },
     {
@@ -29,11 +29,11 @@
       "tema": "carburanti",
       "carburante": "gasolio",
       "titolo": "Gasolio self",
-      "valore": 2.135,
+      "valore": 2.132,
       "unita": "€/l",
-      "delta_7g": -0.0284,
-      "delta_30g": -0.1233,
-      "testo": "Gasolio self a 2,135 €/l: −2,8 cent in una settimana, −12,3 cent in un mese.",
+      "delta_7g": -0.0275,
+      "delta_30g": -0.1265,
+      "testo": "Gasolio self a 2,132 €/l: −2,7 cent in una settimana, −12,7 cent in un mese.",
       "rilevanza": 90
     },
     {
@@ -41,11 +41,11 @@
       "tema": "carburanti",
       "carburante": "metano",
       "titolo": "Metano",
-      "valore": 2.155,
+      "valore": 2.154,
       "unita": "€/kg",
-      "delta_7g": -0.01,
-      "delta_30g": 0.2026,
-      "testo": "Metano a 2,155 €/kg: −1,0 cent in una settimana, +20,3 cent in un mese.",
+      "delta_7g": -0.0112,
+      "delta_30g": 0.2016,
+      "testo": "Metano a 2,154 €/kg: −1,1 cent in una settimana, +20,2 cent in un mese.",
       "rilevanza": 90
     },
     {
@@ -90,11 +90,11 @@
       "tema": "carburanti",
       "carburante": "gpl",
       "titolo": "GPL",
-      "valore": 0.846,
+      "valore": 0.845,
       "unita": "€/l",
-      "delta_7g": -0.0011,
-      "delta_30g": 0.0626,
-      "testo": "GPL a 0,846 €/l: −0,1 cent in una settimana, +6,3 cent in un mese.",
+      "delta_7g": -0.0008,
+      "delta_30g": 0.0625,
+      "testo": "GPL a 0,845 €/l: −0,1 cent in una settimana, +6,2 cent in un mese.",
       "rilevanza": 75.0
     },
     {
@@ -123,12 +123,28 @@
       "rilevanza": 70.1
     },
     {
+      "id": "benzina_striscia",
+      "tema": "carburanti",
+      "carburante": "benzina",
+      "titolo": "5 giorni di ribasso",
+      "testo": "Benzina self: 5 rilevazioni consecutive in ribasso.",
+      "rilevanza": 70
+    },
+    {
+      "id": "metano_striscia",
+      "tema": "carburanti",
+      "carburante": "metano",
+      "titolo": "5 giorni di ribasso",
+      "testo": "Metano: 5 rilevazioni consecutive in ribasso.",
+      "rilevanza": 70
+    },
+    {
       "id": "pieno_benzina",
       "tema": "carburanti",
       "carburante": "benzina",
       "titolo": "Il costo di un pieno",
-      "testo": "Un pieno da 50 litri di benzina self costa 93,58 €: 7,89 € in meno di un mese fa.",
-      "valore": 93.58,
+      "testo": "Un pieno da 50 litri di benzina self costa 93,49 €: 7,98 € in meno di un mese fa.",
+      "valore": 93.49,
       "unita": "€",
       "rilevanza": 70
     },
@@ -140,22 +156,6 @@
       "titolo": "Contratto scaduto per un dipendente su sette",
       "testo": "Aspetta il rinnovo del contratto nazionale il 15% dei dipendenti (il 9% nel privato, il 36% nella PA), in media da 23 mesi. Un anno prima erano il 43%.",
       "rilevanza": 70
-    },
-    {
-      "id": "benzina_striscia",
-      "tema": "carburanti",
-      "carburante": "benzina",
-      "titolo": "4 giorni di ribasso",
-      "testo": "Benzina self: 4 rilevazioni consecutive in ribasso.",
-      "rilevanza": 68
-    },
-    {
-      "id": "metano_striscia",
-      "tema": "carburanti",
-      "carburante": "metano",
-      "titolo": "4 giorni di ribasso",
-      "testo": "Metano: 4 rilevazioni consecutive in ribasso.",
-      "rilevanza": 68
     },
     {
       "id": "salari_ocse",
@@ -171,7 +171,7 @@
       "tema": "carburanti",
       "carburante": "gasolio",
       "titolo": "Gasolio contro benzina",
-      "testo": "Oggi il gasolio costa 26,3 cent al litro più della benzina (self).",
+      "testo": "Oggi il gasolio costa 26,2 cent al litro più della benzina (self).",
       "rilevanza": 65
     },
     {
@@ -229,7 +229,7 @@
       "tema": "carburanti",
       "carburante": "benzina",
       "titolo": "Divario tra regioni",
-      "testo": "Benzina self: Basilicata è la regione più cara (1,898 €/l), Lombardia la più economica (1,860). Differenza: 3,9 cent.",
+      "testo": "Benzina self: Basilicata è la regione più cara (1,897 €/l), Lombardia la più economica (1,858). Differenza: 3,9 cent.",
       "rilevanza": 55
     },
     {
@@ -237,8 +237,8 @@
       "tema": "carburanti",
       "carburante": "benzina",
       "titolo": "Il pieno in autostrada",
-      "testo": "Un pieno di benzina da 50 litri costa in media 2,17 € in più in autostrada.",
-      "valore": 2.17,
+      "testo": "Un pieno di benzina da 50 litri costa in media 2,15 € in più in autostrada.",
+      "valore": 2.15,
       "unita": "€",
       "rilevanza": 50
     }
