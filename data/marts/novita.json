@@ -1,6 +1,6 @@
 {
   "aggiornato_al": "2026-12-22",
-  "generato_il": "2026-12-23T07:56:17+00:00",
+  "generato_il": "2026-12-23T19:06:35+00:00",
   "fonte": "MIMIT",
   "inizio_serie": "2026-07-28",
   "novita": [
@@ -60,6 +60,14 @@
       "rilevanza": 85
     },
     {
+      "id": "barile_gasolio",
+      "tema": "carburanti",
+      "carburante": "gasolio",
+      "titolo": "Dal barile alla pompa",
+      "testo": "Gasolio: nella settimana del 21 dicembre il prezzo industriale (1,074 €/l, senza tasse) supera di 56 centesimi il costo del greggio Brent (0,512 €/l, 87 $ al barile). È 1,7 volte la media 2005–2025 (33 centesimi in euro di oggi).",
+      "rilevanza": 78.0
+    },
+    {
       "id": "salari_inflazione",
       "tema": "salari",
       "ancora": "forbice",
@@ -67,14 +75,6 @@
       "titolo": "Il costo della vita cresce più dei salari",
       "testo": "A novembre 2026 le retribuzioni contrattuali orarie sono cresciute del 2,7% in un anno, i prezzi al consumo (NIC) del 5,4%.",
       "rilevanza": 78
-    },
-    {
-      "id": "barile_gasolio",
-      "tema": "carburanti",
-      "carburante": "gasolio",
-      "titolo": "Dal barile alla pompa",
-      "testo": "Gasolio: nella settimana del 14 dicembre il prezzo industriale (1,095 €/l, senza tasse) supera di 55 centesimi il costo del greggio Brent (0,542 €/l, 93 $ al barile). È 1,7 volte la media 2005–2025 (33 centesimi in euro di oggi).",
-      "rilevanza": 77.2
     },
     {
       "id": "benzina_striscia",
@@ -159,6 +159,14 @@
       "rilevanza": 68
     },
     {
+      "id": "barile_benzina",
+      "tema": "carburanti",
+      "carburante": "benzina",
+      "titolo": "Dal barile alla pompa",
+      "testo": "Benzina: nella settimana del 21 dicembre il prezzo industriale (0,858 €/l, senza tasse) supera di 35 centesimi il costo del greggio Brent (0,512 €/l, 87 $ al barile). È in linea con la media 2005–2025 (28 centesimi in euro di oggi).",
+      "rilevanza": 65.4
+    },
+    {
       "id": "gap_gasolio_benzina",
       "tema": "carburanti",
       "carburante": "gasolio",
@@ -174,14 +182,6 @@
       "titolo": "Donne pagate l'8% in meno all'ora",
       "testo": "Paga oraria lorda mediana nel settore privato: 11,42 € per le donne, 12,42 € per gli uomini. Sulla media la distanza sale al 10,6%.",
       "rilevanza": 64
-    },
-    {
-      "id": "barile_benzina",
-      "tema": "carburanti",
-      "carburante": "benzina",
-      "titolo": "Dal barile alla pompa",
-      "testo": "Benzina: nella settimana del 14 dicembre il prezzo industriale (0,869 €/l, senza tasse) supera di 33 centesimi il costo del greggio Brent (0,542 €/l, 93 $ al barile). È in linea con la media 2005–2025 (28 centesimi in euro di oggi).",
-      "rilevanza": 63.7
     },
     {
       "id": "reale_benzina",
