@@ -1,6 +1,6 @@
 {
-  "aggiornato_al": "2026-12-21",
-  "generato_il": "2026-12-22T15:03:06+00:00",
+  "aggiornato_al": "2026-12-22",
+  "generato_il": "2026-12-23T07:56:17+00:00",
   "fonte": "MIMIT",
   "inizio_serie": "2026-07-28",
   "novita": [
@@ -8,20 +8,20 @@
       "id": "gasolio_striscia",
       "tema": "carburanti",
       "carburante": "gasolio",
-      "titolo": "22 giorni di ribasso",
-      "testo": "Gasolio self: 22 rilevazioni consecutive in ribasso.",
-      "rilevanza": 104
+      "titolo": "23 giorni di ribasso",
+      "testo": "Gasolio self: 23 rilevazioni consecutive in ribasso.",
+      "rilevanza": 106
     },
     {
       "id": "benzina_quadro",
       "tema": "carburanti",
       "carburante": "benzina",
       "titolo": "Benzina self",
-      "valore": 1.868,
+      "valore": 1.867,
       "unita": "€/l",
-      "delta_7g": -0.014,
-      "delta_30g": -0.1611,
-      "testo": "Benzina self a 1,868 €/l: −1,4 cent in una settimana, −16,1 cent in un mese.",
+      "delta_7g": -0.0121,
+      "delta_30g": -0.1622,
+      "testo": "Benzina self a 1,867 €/l: −1,2 cent in una settimana, −16,2 cent in un mese.",
       "rilevanza": 90
     },
     {
@@ -29,11 +29,11 @@
       "tema": "carburanti",
       "carburante": "gasolio",
       "titolo": "Gasolio self",
-      "valore": 2.13,
+      "valore": 2.127,
       "unita": "€/l",
-      "delta_7g": -0.0267,
-      "delta_30g": -0.1287,
-      "testo": "Gasolio self a 2,130 €/l: −2,7 cent in una settimana, −12,9 cent in un mese.",
+      "delta_7g": -0.0219,
+      "delta_30g": -0.1312,
+      "testo": "Gasolio self a 2,127 €/l: −2,2 cent in una settimana, −13,1 cent in un mese.",
       "rilevanza": 90
     },
     {
@@ -43,9 +43,9 @@
       "titolo": "Metano",
       "valore": 2.155,
       "unita": "€/kg",
-      "delta_7g": -0.0107,
+      "delta_7g": -0.0101,
       "delta_30g": 0.2021,
-      "testo": "Metano a 2,155 €/kg: −1,1 cent in una settimana, +20,2 cent in un mese.",
+      "testo": "Metano a 2,155 €/kg: −1,0 cent in una settimana, +20,2 cent in un mese.",
       "rilevanza": 90
     },
     {
@@ -63,9 +63,9 @@
       "id": "salari_inflazione",
       "tema": "salari",
       "ancora": "forbice",
-      "periodo": "ottobre 2026",
+      "periodo": "novembre 2026",
       "titolo": "Il costo della vita cresce più dei salari",
-      "testo": "A ottobre 2026 le retribuzioni contrattuali orarie sono cresciute del 2,6% in un anno, i prezzi al consumo (NIC) del 5,5%.",
+      "testo": "A novembre 2026 le retribuzioni contrattuali orarie sono cresciute del 2,7% in un anno, i prezzi al consumo (NIC) del 5,4%.",
       "rilevanza": 78
     },
     {
@@ -77,12 +77,20 @@
       "rilevanza": 77.2
     },
     {
+      "id": "benzina_striscia",
+      "tema": "carburanti",
+      "carburante": "benzina",
+      "titolo": "8 giorni di ribasso",
+      "testo": "Benzina self: 8 rilevazioni consecutive in ribasso.",
+      "rilevanza": 76
+    },
+    {
       "id": "salari_reali_2021",
       "tema": "salari",
       "ancora": "forbice",
-      "periodo": "12 mesi fino a ottobre 2026",
+      "periodo": "12 mesi fino a novembre 2026",
       "titolo": "Salari reali ancora sotto il 2021",
-      "testo": "Al netto dell'inflazione, negli ultimi 12 mesi i salari contrattuali valgono il 6,0% in meno che nel 2021 (6,9% con l'IPCA). Il punto più basso: −9,7% nei 12 mesi fino a settembre 2023.",
+      "testo": "Al netto dell'inflazione, negli ultimi 12 mesi i salari contrattuali valgono il 6,2% in meno che nel 2021 (7,1% con l'IPCA). Il punto più basso: −9,7% nei 12 mesi fino a settembre 2023.",
       "rilevanza": 76
     },
     {
@@ -90,28 +98,20 @@
       "tema": "carburanti",
       "carburante": "gpl",
       "titolo": "GPL",
-      "valore": 0.846,
+      "valore": 0.845,
       "unita": "€/l",
-      "delta_7g": -0.0004,
-      "delta_30g": 0.0626,
-      "testo": "GPL a 0,846 €/l: ±0,0 cent in una settimana, +6,3 cent in un mese.",
+      "delta_7g": -0.0003,
+      "delta_30g": 0.0625,
+      "testo": "GPL a 0,845 €/l: ±0,0 cent in una settimana, +6,2 cent in un mese.",
       "rilevanza": 75.0
-    },
-    {
-      "id": "benzina_striscia",
-      "tema": "carburanti",
-      "carburante": "benzina",
-      "titolo": "7 giorni di ribasso",
-      "testo": "Benzina self: 7 rilevazioni consecutive in ribasso.",
-      "rilevanza": 74
     },
     {
       "id": "salari_settori",
       "tema": "salari",
       "ancora": "settori",
-      "periodo": "12 mesi fino a ottobre 2026",
+      "periodo": "12 mesi fino a novembre 2026",
       "titolo": "Nessun settore ha recuperato l'inflazione",
-      "testo": "Dal 2021 i prezzi sono saliti del 20,0%. Al netto dell'inflazione il calo più forte è in alberghi e ristorazione (−9,5%), il più leggero in estrazione di minerali (−2,6%).",
+      "testo": "Dal 2021 i prezzi sono saliti del 20,6%. Al netto dell'inflazione il calo più forte è in alberghi e ristorazione (−9,8%), il più leggero in estrazione di minerali (−2,7%).",
       "rilevanza": 72
     },
     {
@@ -135,8 +135,8 @@
       "tema": "carburanti",
       "carburante": "benzina",
       "titolo": "Il costo di un pieno",
-      "testo": "Un pieno da 50 litri di benzina self costa 93,42 €: 8,06 € in meno di un mese fa.",
-      "valore": 93.42,
+      "testo": "Un pieno da 50 litri di benzina self costa 93,36 €: 8,11 € in meno di un mese fa.",
+      "valore": 93.36,
       "unita": "€",
       "rilevanza": 70
     },
@@ -144,9 +144,9 @@
       "id": "salari_rinnovi",
       "tema": "salari",
       "ancora": "rinnovi",
-      "periodo": "ottobre 2026",
+      "periodo": "novembre 2026",
       "titolo": "Contratto scaduto per un dipendente su sette",
-      "testo": "Aspetta il rinnovo del contratto nazionale il 15% dei dipendenti (il 9% nel privato, il 36% nella PA), in media da 23 mesi. Un anno prima erano il 43%.",
+      "testo": "Aspetta il rinnovo del contratto nazionale il 15% dei dipendenti (il 9% nel privato, il 36% nella PA), in media da 24 mesi. Un anno prima erano il 43%.",
       "rilevanza": 70
     },
     {
@@ -163,7 +163,7 @@
       "tema": "carburanti",
       "carburante": "gasolio",
       "titolo": "Gasolio contro benzina",
-      "testo": "Oggi il gasolio costa 26,1 cent al litro più della benzina (self).",
+      "testo": "Oggi il gasolio costa 26,0 cent al litro più della benzina (self).",
       "rilevanza": 65
     },
     {
@@ -221,7 +221,7 @@
       "tema": "carburanti",
       "carburante": "benzina",
       "titolo": "Divario tra regioni",
-      "testo": "Benzina self: Basilicata è la regione più cara (1,896 €/l), Lombardia la più economica (1,857). Differenza: 3,9 cent.",
+      "testo": "Benzina self: Basilicata è la regione più cara (1,893 €/l), Lombardia la più economica (1,855). Differenza: 3,7 cent.",
       "rilevanza": 55
     },
     {
@@ -229,8 +229,8 @@
       "tema": "carburanti",
       "carburante": "benzina",
       "titolo": "Il pieno in autostrada",
-      "testo": "Un pieno di benzina da 50 litri costa in media 2,15 € in più in autostrada.",
-      "valore": 2.15,
+      "testo": "Un pieno di benzina da 50 litri costa in media 2,19 € in più in autostrada.",
+      "valore": 2.19,
       "unita": "€",
       "rilevanza": 50
     }

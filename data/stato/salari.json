@@ -1,5 +1,5 @@
 {
-  "controllato_il": "2026-12-22",
+  "controllato_il": "2026-12-23",
   "ultimo_errore": {
     "il": "2026-12-16",
     "fonti": [
@@ -7,8 +7,8 @@
     ]
   },
   "periodi": {
-    "retribuzioni contrattuali (ISTAT)": "2026-10",
-    "contratti in attesa di rinnovo (ISTAT)": "2026-10",
+    "retribuzioni contrattuali (ISTAT)": "2026-11",
+    "contratti in attesa di rinnovo (ISTAT)": "2026-11",
     "retribuzioni di fatto per ULA (ISTAT, OROS)": "2026-T3",
     "paga oraria per settore (ISTAT, RACLI)": "2023",
     "paga oraria per provincia (ISTAT, RACLI)": "2023",
