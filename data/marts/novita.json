@@ -1,6 +1,6 @@
 {
   "aggiornato_al": "2026-12-29",
-  "generato_il": "2026-12-30T15:13:46+00:00",
+  "generato_il": "2026-12-30T19:41:38+00:00",
   "fonte": "MIMIT",
   "inizio_serie": "2026-07-28",
   "novita": [
@@ -26,14 +26,6 @@
       "delta_30g": -0.0712,
       "testo": "Gasolio self a 2,122 €/l: −0,6 cent in una settimana, −7,1 cent in un mese.",
       "rilevanza": 78.5
-    },
-    {
-      "id": "barile_gasolio",
-      "tema": "carburanti",
-      "carburante": "gasolio",
-      "titolo": "Dal barile alla pompa",
-      "testo": "Gasolio: nella settimana del 21 dicembre il prezzo industriale (1,074 €/l, senza tasse) supera di 56 centesimi il costo del greggio Brent (0,512 €/l, 87 $ al barile). È 1,7 volte la media 2005–2025 (33 centesimi in euro di oggi).",
-      "rilevanza": 78.0
     },
     {
       "id": "salari_inflazione",
@@ -64,6 +56,14 @@
       "titolo": "Salari reali ancora sotto il 2021",
       "testo": "Al netto dell'inflazione, negli ultimi 12 mesi i salari contrattuali valgono il 6,2% in meno che nel 2021 (7,1% con l'IPCA). Il punto più basso: −9,7% nei 12 mesi fino a settembre 2023.",
       "rilevanza": 76
+    },
+    {
+      "id": "barile_gasolio",
+      "tema": "carburanti",
+      "carburante": "gasolio",
+      "titolo": "Dal barile alla pompa",
+      "testo": "Gasolio: nella settimana del 28 dicembre il prezzo industriale (1,064 €/l, senza tasse) supera di 53 centesimi il costo del greggio Brent (0,537 €/l, 91 $ al barile). È 1,6 volte la media 2005–2025 (33 centesimi in euro di oggi).",
+      "rilevanza": 75.2
     },
     {
       "id": "salari_settori",
@@ -119,14 +119,6 @@
       "rilevanza": 68
     },
     {
-      "id": "barile_benzina",
-      "tema": "carburanti",
-      "carburante": "benzina",
-      "titolo": "Dal barile alla pompa",
-      "testo": "Benzina: nella settimana del 21 dicembre il prezzo industriale (0,858 €/l, senza tasse) supera di 35 centesimi il costo del greggio Brent (0,512 €/l, 87 $ al barile). È in linea con la media 2005–2025 (28 centesimi in euro di oggi).",
-      "rilevanza": 65.4
-    },
-    {
       "id": "gap_gasolio_benzina",
       "tema": "carburanti",
       "carburante": "gasolio",
@@ -142,6 +134,14 @@
       "titolo": "Donne pagate l'8% in meno all'ora",
       "testo": "Paga oraria lorda mediana nel settore privato: 11,42 € per le donne, 12,42 € per gli uomini. Sulla media la distanza sale al 10,6%.",
       "rilevanza": 64
+    },
+    {
+      "id": "barile_benzina",
+      "tema": "carburanti",
+      "carburante": "benzina",
+      "titolo": "Dal barile alla pompa",
+      "testo": "Benzina: nella settimana del 28 dicembre il prezzo industriale (0,852 €/l, senza tasse) supera di 31 centesimi il costo del greggio Brent (0,537 €/l, 91 $ al barile). È in linea con la media 2005–2025 (28 centesimi in euro di oggi).",
+      "rilevanza": 62.6
     },
     {
       "id": "reale_benzina",
