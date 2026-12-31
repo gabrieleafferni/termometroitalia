@@ -1,6 +1,6 @@
 {
-  "aggiornato_al": "2026-12-29",
-  "generato_il": "2026-12-30T19:41:38+00:00",
+  "aggiornato_al": "2026-12-30",
+  "generato_il": "2026-12-31T07:54:12+00:00",
   "fonte": "MIMIT",
   "inizio_serie": "2026-07-28",
   "novita": [
@@ -20,12 +20,12 @@
       "tema": "carburanti",
       "carburante": "gasolio",
       "titolo": "Gasolio self",
-      "valore": 2.122,
+      "valore": 2.12,
       "unita": "€/l",
       "delta_7g": -0.0055,
-      "delta_30g": -0.0712,
-      "testo": "Gasolio self a 2,122 €/l: −0,6 cent in una settimana, −7,1 cent in un mese.",
-      "rilevanza": 78.5
+      "delta_30g": -0.073,
+      "testo": "Gasolio self a 2,120 €/l: −0,6 cent in una settimana, −7,3 cent in un mese.",
+      "rilevanza": 79.2
     },
     {
       "id": "salari_inflazione",
@@ -43,10 +43,10 @@
       "titolo": "Benzina self",
       "valore": 1.865,
       "unita": "€/l",
-      "delta_7g": -0.0021,
-      "delta_30g": -0.0651,
+      "delta_7g": -0.0015,
+      "delta_30g": -0.0653,
       "testo": "Benzina self a 1,865 €/l: −0,2 cent in una settimana, −6,5 cent in un mese.",
-      "rilevanza": 76.0
+      "rilevanza": 76.1
     },
     {
       "id": "salari_reali_2021",
@@ -95,8 +95,8 @@
       "tema": "carburanti",
       "carburante": "benzina",
       "titolo": "Il costo di un pieno",
-      "testo": "Un pieno da 50 litri di benzina self costa 93,26 €: 3,25 € in meno di un mese fa.",
-      "valore": 93.26,
+      "testo": "Un pieno da 50 litri di benzina self costa 93,25 €: 3,27 € in meno di un mese fa.",
+      "valore": 93.25,
       "unita": "€",
       "rilevanza": 70
     },
@@ -123,7 +123,7 @@
       "tema": "carburanti",
       "carburante": "gasolio",
       "titolo": "Gasolio contro benzina",
-      "testo": "Oggi il gasolio costa 25,6 cent al litro più della benzina (self).",
+      "testo": "Oggi il gasolio costa 25,5 cent al litro più della benzina (self).",
       "rilevanza": 65
     },
     {
@@ -191,10 +191,10 @@
       "titolo": "Metano",
       "valore": 2.144,
       "unita": "€/kg",
-      "delta_7g": -0.0105,
-      "delta_30g": -0.0109,
-      "testo": "Metano a 2,144 €/kg: −1,0 cent in una settimana, −1,1 cent in un mese.",
-      "rilevanza": 54.4
+      "delta_7g": -0.0066,
+      "delta_30g": -0.0117,
+      "testo": "Metano a 2,144 €/kg: −0,7 cent in una settimana, −1,2 cent in un mese.",
+      "rilevanza": 54.7
     },
     {
       "id": "gpl_quadro",
@@ -203,9 +203,9 @@
       "titolo": "GPL",
       "valore": 0.845,
       "unita": "€/l",
-      "delta_7g": -0.0002,
-      "delta_30g": -0.0045,
-      "testo": "GPL a 0,845 €/l: ±0,0 cent in una settimana, −0,5 cent in un mese.",
+      "delta_7g": 0.0,
+      "delta_30g": -0.0044,
+      "testo": "GPL a 0,845 €/l: ±0,0 cent in una settimana, −0,4 cent in un mese.",
       "rilevanza": 51.8
     },
     {
@@ -213,8 +213,8 @@
       "tema": "carburanti",
       "carburante": "benzina",
       "titolo": "Il pieno in autostrada",
-      "testo": "Un pieno di benzina da 50 litri costa in media 2,33 € in più in autostrada.",
-      "valore": 2.33,
+      "testo": "Un pieno di benzina da 50 litri costa in media 2,32 € in più in autostrada.",
+      "valore": 2.32,
       "unita": "€",
       "rilevanza": 50
     }
